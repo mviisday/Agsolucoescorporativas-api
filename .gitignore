@@ -43,3 +43,5 @@ out/
 
 ### Logs & Local Data ###
 *.log
+
+.gradle-home/
